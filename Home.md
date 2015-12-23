@@ -3,3 +3,4 @@
 * Resume page
 * About me page
 * Showcase skills
+* Link to social media
